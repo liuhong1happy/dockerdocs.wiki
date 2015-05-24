@@ -13,6 +13,7 @@
     gedit Dockerfile
 
 写入如下内容：
+
     FROM        ubuntu:14.04
 
     MAINTAINER  liuhong1.happy@163.com
