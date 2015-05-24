@@ -40,10 +40,15 @@
     CMD ["gitbook", "serve", "/gitbook"]
 
 5.运行容器
+
     docker run -d -p 4000:4000 --name gitbook -v /workdir/dockerdocs:/gitbook gitbook
+
 6.查看容器是否启动成功
+
     docker ps -a |grep gitbook 
     40ac3b19ccca        gitbook:latest            "gitbook serve /gitb   20 minutes ago      Up 20 minutes               0.0.0.0:4000->4000/tcp        gitbook 
+
 7.访问本地搭建的gitbook书籍地址
+
     http://localhost:4000/index.html
 
