@@ -1,10 +1,17 @@
 1.安装docker
+
 2.download dockerdocs
-git clone git@github.com:liuhong1happy/dockerdocs.git /dockerdocs
+
+    git clone git@github.com:liuhong1happy/dockerdocs.git /dockerdocs
+
 3.进入目录
-cd /dockerdocs
+
+    cd /dockerdocs
+
 4.编写Dockerfile
-gedit Dockerfile
+
+    gedit Dockerfile
+
 写入如下内容：
     FROM        ubuntu:14.04
 
