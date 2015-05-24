@@ -1,6 +1,6 @@
 1.安装docker
 
-2.download dockerdocs
+2.download dockerdocs(如果这里download不成功，请阅读[Github上添加ssh public key并download](https://github.com/liuhong1happy/dockerdocs/wiki/Github%E4%B8%8A%E6%B7%BB%E5%8A%A0ssh-public-key%E5%B9%B6download))
 
     git clone git@github.com:liuhong1happy/dockerdocs.git /dockerdocs
 
