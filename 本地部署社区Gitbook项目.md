@@ -54,6 +54,6 @@
 
     git clone git@github.com:liuhong1happy/dockerdocs.git /dockerdocs
     cd /dockerdocs
-    docker retart gitbook
+    docker restart gitbook
     
 注意：本文是在`ubuntu14.04`下的安装，后边有条件欢迎社区爱好者更新其他系统下的安装。
