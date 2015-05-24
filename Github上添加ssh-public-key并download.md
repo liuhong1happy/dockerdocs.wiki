@@ -38,7 +38,7 @@
 
 2、登录后的右上角，点击setting
 
-![login-github](https://github.com/liuhong1happy/dockerdocs/tree/master/Images/login-github.png)
+![login-github](https://github.com/liuhong1happy/dockerdocs/blob/master/Images/login-github.png)
 
 3、再次点击左边的SSH keys
 
