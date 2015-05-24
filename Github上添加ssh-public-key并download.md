@@ -44,7 +44,7 @@
 
 4、接着点击按钮 Add SSH key
 
-![add-ssh-public-key](https://github.com/liuhong1happy/dockerdocs/tree/master/Images/add-ssh-public-key.png)
+![add-ssh-public-key](https://github.com/liuhong1happy/dockerdocs/blob/master/Images/add-ssh-public-key.png)
 
 
 5、title就随便输入一个名称，把刚才复制好的ssh key粘贴到key里边去，点击Add ky后便顺利添加SSH key成功了。
