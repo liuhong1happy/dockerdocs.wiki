@@ -39,7 +39,7 @@
 
 5.运行容器
 
-    docker run -d -p 4000:4000 --name gitbook-v /dockerdocs:/gitbook gitbook
+    docker run -d -p 4000:4000 --name gitbook -v /dockerdocs:/gitbook gitbook
 
 6.查看容器是否启动成功
 
